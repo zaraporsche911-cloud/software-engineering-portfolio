@@ -1,0 +1,15 @@
+{
+  "name": "Toufik N'sabi — Software Engineering Portfolio",
+  "short_name": "Toufik N'sabi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f5ef",
+  "theme_color": "#15211d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

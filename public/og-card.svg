@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f5ef"/>
+  <path d="M0 0H1200V630H0z" fill="url(#grid)" opacity=".45"/>
+  <circle cx="1080" cy="90" r="240" fill="#dfff83" opacity=".72"/>
+  <rect x="70" y="68" width="58" height="58" rx="29" fill="#15211d"/>
+  <text x="99" y="105" fill="#dfff83" font-family="Arial, sans-serif" font-size="18" font-weight="800" text-anchor="middle">TN</text>
+  <text x="70" y="205" fill="#1f7158" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3">AI FULL-STACK ENGINEER</text>
+  <text x="70" y="300" fill="#15211d" font-family="Georgia, serif" font-size="72" font-weight="700">Toufik N'sabi</text>
+  <text x="70" y="385" fill="#15211d" font-family="Georgia, serif" font-size="54">Dependable software</text>
+  <text x="70" y="450" fill="#15211d" font-family="Georgia, serif" font-size="54">for real operations.</text>
+  <text x="70" y="540" fill="#65736e" font-family="Arial, sans-serif" font-size="20">Spring Boot · React · PostgreSQL · Docker · Applied AI</text>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#15211d" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+</svg>
