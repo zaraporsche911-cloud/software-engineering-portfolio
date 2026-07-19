@@ -3,7 +3,7 @@ import { ProjectCard } from '../components/projects/ProjectCard'
 import { projects } from '../data/projects'
 
 export function ProjectsSection() {
-  const [flagship, ...plannedProjects] = projects
+  const [featuredProject, ...additionalProjects] = projects
 
   return (
     <section className="section section--dark" id="projects">
@@ -11,12 +11,12 @@ export function ProjectsSection() {
         <SectionHeading
           eyebrow="Selected work"
           title="Projects are the proof."
-          description="One completed flagship application, followed by two deliberately scoped product directions. Status is shown clearly so shipped work and future thinking are never confused."
+          description="Two completed FleetOps applications demonstrate full-stack and AI engineering; one future direction remains clearly labeled so shipped work and product thinking are never confused."
         />
         <div className="projects-stack">
-          <ProjectCard project={flagship} featured />
+          <ProjectCard project={featuredProject} featured />
           <div className="projects-grid">
-            {plannedProjects.map((project) => <ProjectCard key={project.slug} project={project} />)}
+            {additionalProjects.map((project) => <ProjectCard key={project.slug} project={project} />)}
           </div>
         </div>
       </div>

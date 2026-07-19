@@ -133,7 +133,7 @@ export function ProjectCaseStudyPage() {
             <div className="screenshot-gallery">
               {project.screenshots.map((screenshot) => (
                 <figure key={screenshot.src}>
-                  <img src={screenshot.src} alt={screenshot.alt} loading="lazy" width="1295" height="578" />
+                  <img src={screenshot.src} alt={screenshot.alt} loading="lazy" width={screenshot.width} height={screenshot.height} />
                   <figcaption>{screenshot.caption}</figcaption>
                 </figure>
               ))}
