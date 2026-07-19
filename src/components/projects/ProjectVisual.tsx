@@ -49,11 +49,11 @@ function ReportingPreview() {
     <div className="reporting-preview">
       <div className="reporting-preview__title"><span /><b /></div>
       <div className="reporting-preview__pipeline">
-        <div><span>01</span><i>Source files</i></div>
+        <div><span>01</span><i>Question</i></div>
         <b>→</b>
         <div><span>02</span><i>Validate</i></div>
         <b>→</b>
-        <div><span>03</span><i>Review</i></div>
+        <div><span>03</span><i>Report</i></div>
       </div>
       <div className="reporting-preview__table">
         <span /><span /><span /><span />

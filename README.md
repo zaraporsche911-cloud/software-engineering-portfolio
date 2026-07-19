@@ -60,4 +60,4 @@ After the final production domain is known, add that domain to canonical metadat
 
 ## Content accuracy
 
-Fleet Control Tower is labeled as a built flagship project. AI Reporting Assistant and Operations KPI SaaS are explicitly labeled as planned concepts so the portfolio never presents unbuilt work as shipped software.
+Fleet Control Tower and AI Reporting Assistant are labeled as built projects with links to their public repositories and authentic product screenshots. Operations KPI SaaS remains explicitly labeled as a planned concept so the portfolio never presents unbuilt work as shipped software.
